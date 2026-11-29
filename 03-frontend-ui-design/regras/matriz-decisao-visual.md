@@ -1,16 +1,20 @@
 # Matriz de Decisão Visual (Skills de UI & Design)
 
-Ao trabalhar em interfaces ou peças visuais, cite explicitamente o nome da skill escolhida quando houver opções próximas:
+Ao trabalhar em interfaces, design systems ou peças visuais, cite explicitamente o nome da skill escolhida quando houver opções próximas:
 
 | Cenário / Necessidade | Combinação Recomendada | Observação Chave |
 | :--- | :--- | :--- |
-| **Landing page / site institucional / portfólio** | `frontend-design` + `antiwebslop` (ou `design-taste-frontend`) | Em `design-taste-frontend`, use os módulos em `references/` sem carregar arquivos gigantes inteiros. |
-| **Dashboard / Admin / Tela de App** | `design-taste-frontend` (`references/app-screens.md`) + `antiwebslop` | Seguir o fluxo de app screens (`app-screens/`), nunca o fluxo de landing page. |
-| **Aplicar paleta/tipografia consistente** | `theme-factory` | 10 temas prontos em `skills/theme-factory/themes/*.md`. |
-| **App React + shadcn/ui multi-tela complexo** | `web-artifacts-builder` | **Não usar** para HTML simples de arquivo único. |
-| **Arte generativa interativa (p5.js)** | `algorithmic-art` | Gera filosofia algorítmica + viewer HTML/JS. |
-| **Peça gráfica estática (`.png`/`.pdf`)** | `canvas-design` | Utiliza fontes locais em `canvas-fonts/`. |
-| **Auditoria de UI/UX, acessibilidade e copy** | `web-design-guidelines` + `writing-guidelines` | Checklist rápido de interface e textos de produto. |
+| **Partindo de um link/layout do Figma** | `figma-context` + `ui-component-libraries` | Extrai layout e tokens via `get_figma_data` (MCP `figma`) e mapeia para shadcn/Base UI/Coss UI em vez de `div`s absolutas. |
+| **Landing page / site institucional de alto nível** | `design-taste-frontend` (`v2.5.1`) + `impeccable` (modo `Persuade`) | `design-taste-frontend` traz sistema completo com fotos curadas e finish gate; `impeccable` refina tipografia (`typeset`), hierarquia e slop. |
+| **Dashboard / Admin / App UI densa** | `impeccable` (modo `Operate`) + `ui-component-libraries` + `design-taste-frontend/references/app-screens.md` | Priorizar escaneabilidade, bordas sutis, tabelas/filtros Kibo/Coss e checagem de estados vazios/erro. |
+| **Site criativo ou direção sob medida sem templates** | `frontend-design` + `gemini-frontend-design` + `antiwebslop` | Disciplina estrita de 3 tamanhos tipográficos, abandono do split 50/50 e paletas fora do clichê bege/neon. |
+| **Refinar, polir ou auditar tela existente** | `impeccable` (`critique`, `audit`, `polish`, `bolder`, `quieter`, `distill`) + `learn-taste` | Ao corrigir preferências estéticas na sessão, persistir a regra em `DESIGN.md` via `learn-taste`. |
+| **Escolher componentes / ícones / paletas / protótipos** | `ui-component-libraries` + `pick-ui-library` + `pocket-design` (MCP) + `prototype` | Nunca inventar botão ou modal do zero; para explorar opções visuais rápidas, usar `prototype`. |
+| **Aplicar paleta pronta / temas** | `theme-factory` + `pocket-design` (`make_palette`, `check_contrast`) | 10 temas prontos em `themes/*.md` + validação WCAG AA/APCA. |
+| **App React + shadcn/ui multi-tela em arquivo único** | `web-artifacts-builder` | **Não usar** para HTML simples (ver `compatibilidade-windows-ui.md` para Git Bash + `pnpm`). |
+| **Arte generativa (p5.js) / peças `.png`/`.pdf`** | `algorithmic-art` / `canvas-design` | Utiliza fontes locais em `canvas-fonts/`. |
 
-## Relação com o Setor 04 (React/Next.js)
-- Para regras de performance de renderização, estado e composição em React/Next.js, consulte também o **Setor 04** ([`../../04-react-nextjs-mobile/SETOR.md`](../../04-react-nextjs-mobile/SETOR.md)).
+## Relação com Outros Setores
+- **Motion & Acabamento (Setor 04):** Para animações, springs, gestos, Sonner e UI polish — [`../../04-motion-animacoes-acabamento/SETOR.md`](../../04-motion-animacoes-acabamento/SETOR.md).
+- **React, Next.js & Mobile (Setor 05):** Para performance de renderização, composição e mobile nativo/Expo — [`../../05-react-nextjs-mobile/SETOR.md`](../../05-react-nextjs-mobile/SETOR.md).
+- **QA & Testes Visuais no Navegador (Setor 07):** Para validar telas no Chromium real (`playwright-cli` / `@playwright/mcp`) e estressar layouts (`break-ui`) — [`../../07-qa-browser-testes/SETOR.md`](../../07-qa-browser-testes/SETOR.md).

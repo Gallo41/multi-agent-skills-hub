@@ -33,3 +33,4 @@ Win64/
 
 # Graphify cache (keep curated graphs and wiki, ignore raw cache)
 graphify-out/cache/
+graphify-out/20[0-9][0-9]-*/

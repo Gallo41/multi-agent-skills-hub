@@ -1,8 +1,8 @@
-<#
+﻿<#
 .SYNOPSIS
   multi-agent-skills-hub One-Click Installer for Windows
 .DESCRIPTION
-  Links all 38 skills across 6 sectors into Claude Code, Antigravity, OpenCode, and Cursor
+  Links all 64 skills across 8 sectors into Claude Code, Antigravity, OpenCode, and Cursor
   using canonical NTFS Junctions (no admin rights required).
 #>
 
@@ -20,7 +20,6 @@ Write-Host " Source: $repoRoot" -ForegroundColor Cyan
 Write-Host " Target User: $userHome" -ForegroundColor Cyan
 Write-Host "==========================================================" -ForegroundColor Cyan
 
-# Define mirror directories for different AI agents
 $mirrors = @(
     (Join-Path $userHome ".claude\skills"),
     (Join-Path $userHome ".gemini\skills"),
@@ -35,8 +34,7 @@ foreach ($mirror in $mirrors) {
     }
 }
 
-# Find all physical skills across sectors
-$sectorDirs = Get-ChildItem -Path $repoRoot -Directory | Where-Object { $_.Name -match "^\d{2}-" }
+$sectorDirs = Get-ChildItem -Path $repoRoot -Directory | Where-Object { $_.Name -match "^\d{2}-" } | Sort-Object Name
 $totalSkills = 0
 
 foreach ($sector in $sectorDirs) {
@@ -64,27 +62,28 @@ foreach ($sector in $sectorDirs) {
     }
 }
 
-# Global Router Template Setup for Claude Code & Gemini CLI
 $claudeRouter = Join-Path $userHome ".claude\CLAUDE.md"
 $geminiRouter = Join-Path $userHome ".gemini\GEMINI.md"
 
 $routerTemplate = @"
 # Global Multi-Agent Router & Knowledge Graph
 
-> **Config Knowledge Graph**: Skills and governance are organized into 6 sectors in `$repoRoot` with local graph in `$repoRoot\graphify-out\`.
-> To query any rule or skill without loading raw files:
+> **Config Knowledge Graph**: Rules and $totalSkills skills are organized into 8 sectors in `$repoRoot` with local graph in `$repoRoot\graphify-out\`.
+> Query any rule or skill without reading raw files:
 > ```powershell
 > Push-Location "$repoRoot"; graphify query "<topic>"; Pop-Location
 > ```
-> Or browse the master map at `$repoRoot\CATALOGO_SETORES.md`.
+> Or browse the master catalog at `$repoRoot\CATALOGO_SETORES.md`.
 
-## Active Sectors
-- **01. Governance**: Sprints 10%, Git Auto-Sync, Multi-AI Protocol.
-- **02. Engineering & Superpowers**: 13 workflow skills (TDD, debugging, execution plans, parallel subagents, code review, worktrees).
-- **03. Frontend, UI & Design**: 10 skills (frontend-design, antiwebslop, pocket-design MCP, design-taste, theme-factory, canvas-design).
-- **04. React, Next.js & Mobile**: 4 Vercel skills (react-best-practices, composition-patterns, view-transitions, react-native).
-- **05. Security, Cloud & Deploy**: 4 skills (security-audit, vercel-optimize, deploy-to-vercel, vercel-cli-with-tokens).
-- **06. Automation, AI & Knowledge**: 7 skills (graphify, agy-fast MCP, agent-browser, google-maps-scraper, skill-creator, writing-skills).
+## Active 8 Sectors
+- **01. Governança & Descoberta**: `niche-discovery` (`CONTEXT.md`), Sprints 10%, Git Auto-Sync, Multi-IA Protocol.
+- **02. Engenharia & Superpowers**: 13 workflow skills (TDD, debugging, plans, parallel subagents, code review, worktrees).
+- **03. Frontend, UI Design & Figma**: 17 skills (`impeccable`, `design-taste-frontend` v2.5.1, `frontend-design`, `gemini-frontend-design`, `antiwebslop`, `ui-component-libraries`, `pick-ui-library`, `figma-context` MCP, `pocket-design` MCP, `theme-factory`, `prototype`, `learn-taste`).
+- **04. Motion & Acabamento**: 13 Emil Kowalski skills (`emil-design-eng`, `apple-design`, `animate`, `choreograph`, `gestures`, `animation-performance`, `review-animations`, `ask-emil`, `ask-sonner`).
+- **05. React, Next.js & Mobile**: 7 skills (4 Vercel skills + `animate-expo`, `mobile-native`, `write-swift`).
+- **06. Segurança, Cloud & Deploy**: 4 skills (`security-audit`, `vercel-optimize`, `deploy-to-vercel`, `vercel-cli-with-tokens`).
+- **07. QA, Browser & Testes E2E**: 3 skills (`playwright-cli` + `@playwright/mcp`, `agent-browser`, `break-ui`).
+- **08. Automação, IA & Conhecimento**: 6 skills (`graphify`, `agy-fast` MCP, `google-maps-scraper`, `skill-creator`, `writing-skills`, `diagnosing-superpowers`).
 "@
 
 $utf8NoBom = New-Object System.Text.UTF8Encoding($false)
@@ -98,6 +97,6 @@ if (-not (Test-Path $geminiRouter) -or $Force) {
 }
 
 Write-Host "==========================================================" -ForegroundColor Cyan
-Write-Host " [SUCCESS] $totalSkills skills successfully linked to all mirrors!" -ForegroundColor Green
+Write-Host " [SUCCESS] $totalSkills skills linked across 8 sectors!" -ForegroundColor Green
 Write-Host " Compatible with: Claude Code, Antigravity, Cursor, OpenCode" -ForegroundColor Yellow
 Write-Host "==========================================================" -ForegroundColor Cyan

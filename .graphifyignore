@@ -1,0 +1,20 @@
+# Ignore dependencies, heavy bundled media assets, and temp caches from AST/Graph indexing
+node_modules/
+**/node_modules/**
+**/assets/icons/**
+**/assets/photos/**
+**/assets/objects/**
+**/assets/layout/**
+**/assets/moments/**
+**/assets/scenes/**
+**/assets/components/**
+**/assets/ui/**
+**/scripts/data/**
+**/*.webp
+**/*.jpg
+**/*.jpeg
+**/*.png
+**/*.ttf
+**/*.woff2
+**/*.svg
+graphify-out/

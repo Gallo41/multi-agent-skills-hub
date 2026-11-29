@@ -1,42 +1,41 @@
 <div align="center">
 
-# ÃƒÆ’Ã‚Â°Ãƒâ€¦Ã‚Â¸Ãƒâ€¦Ã¢â‚¬â„¢Ãƒâ€šÃ‚Â multi-agent-skills-hub
+# 🌐 multi-agent-skills-hub
 
 **Production-grade, sector-organized skills and governance architecture for AI coding agents.**  
 *Native compatibility for Claude Code, Google Antigravity, OpenCode, Cursor, and Codex.*
 
 [![License](https://img.shields.io/badge/license-MIT%2FApache--2.0-blue.svg)](#license)
-[![Skills Count](https://img.shields.io/badge/skills-41%20active-success.svg)](#the-6-sectors)
-[![Knowledge Graph](https://img.shields.io/badge/graph-2%2C300%2B%20nodes-purple.svg)](#how-the-knowledge-graph-works)
+[![Skills Count](https://img.shields.io/badge/skills-64%20active-success.svg)](#the-8-sectors)
+[![Sectors](https://img.shields.io/badge/sectors-8%20domains-orange.svg)](#the-8-sectors)
 [![Cross-Platform](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey.svg)](#quick-start)
 
-[English](#english) ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â· [PortuguÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Âªs](#portuguÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Âªs)
+[English](#english) · [Português](#português)
 
 </div>
 
 ---
 
 <a name="english"></a>
-## ÃƒÆ’Ã‚Â°Ãƒâ€¦Ã‚Â¸ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢Ãƒâ€šÃ‚Â¡ The Problem
+## The Problem
 
-Most developers configure AI coding agents by dumping dozens of monolithic `.md` files (50 KB+ each) into the agent's root prompt. This triggers severe drawbacks:
-1. **Context Bloat:** Thousands of useless tokens loaded on every turn, degrading reasoning quality.
-2. **TTFT Latency Floor:** Waiting 6ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â€šÂ¬Ã…â€œ8 seconds per turn for basic read-only tool calls.
-3. **AI Slop:** Generic, uninspired web interfaces with low-contrast, clichÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â© purple gradients.
-4. **Agent Amnesia:** Switching between Claude Code, Antigravity, or Cursor forces you to re-explain project rules repeatedly.
+Dumping dozens of unindexed `.md` files into an AI agent's context causes severe degradation:
+1. **Context Bloat:** Thousands of irrelevant tokens loaded on every turn.
+2. **Slow Tool Loops:** Serial file reads and shell searches burning 6–8s per round-trip.
+3. **AI Slop & Generic Motion:** Cliché layouts, invented `<button>` styles, and mechanical animations.
+4. **Tool Fragmentation:** Re-configuring Claude Code, Antigravity, and Cursor separately.
 
-## ÃƒÆ’Ã‚Â°Ãƒâ€¦Ã‚Â¸Ãƒâ€¦Ã‚Â¡ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ The Solution: `multi-agent-skills-hub`
+## The Architecture: 8 Engineering Sectors + Knowledge Graph
 
-`multi-agent-skills-hub` organizes **41 specialized skills** into **6 distinct engineering sectors**, indexed by a local **Knowledge Graph (Graphify)**:
+`multi-agent-skills-hub` organizes **64 specialized skills** across **8 lifecycle domains**, indexed by a local **Knowledge Graph (Graphify)**:
 
-- ÃƒÆ’Ã‚Â°Ãƒâ€¦Ã‚Â¸Ãƒâ€šÃ‚Â§Ãƒâ€šÃ‚Â  **Zero Context Clutter:** Agents query the AST+semantic graph (`graphify query`) to fetch only the exact 15 lines of guidance they need.
-- ÃƒÆ’Ã‚Â¢Ãƒâ€¦Ã‚Â¡Ãƒâ€šÃ‚Â¡ **Tool-Call Acceleration:** Integrated with `agy-fast` MCP for sub-70ms batch searches and atomic multi-file edits.
-- ÃƒÆ’Ã‚Â°Ãƒâ€¦Ã‚Â¸Ãƒâ€¦Ã‚Â½Ãƒâ€šÃ‚Â¨ **Anti-Slop Design System:** Strict UI aesthetics (`antiwebslop`), paired with `pocket-design` MCP for instant SVG icons (Phosphor, Feather), Google Fonts, and OKLCH palettes.
-- ÃƒÆ’Ã‚Â°Ãƒâ€¦Ã‚Â¸ÃƒÂ¢Ã¢â€šÂ¬Ã‚ÂÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â **Single Source of Truth:** Canonical junctions/symlinks ensure Claude Code (`~/.claude/skills`), Antigravity (`~/.gemini/skills`), and OpenCode/Cursor (`~/.agents/skills`) share the exact same configuration without duplicating files.
+- **Zero Context Clutter:** Agents query the local graph (`graphify query`) to load only relevant rules.
+- **Complete Design-to-QA Stack:** Pairs Figma MCP (`GLips/Figma-Context-MCP`), `impeccable` (`v4.12.0`), `taste-skill` (`v2.5.1`), Emil Kowalski's motion engineering suite (`emilkowalski/skills`), 10 curated UI component registries (`ui-component-libraries`), and real-browser Playwright QA (`@playwright/cli` + `@playwright/mcp`).
+- **Single Source of Truth:** Canonical symlinks / NTFS junctions link `~/.claude/skills`, `~/.gemini/skills`, and `~/.agents/skills` to the exact same folder without duplicating files.
 
 ---
 
-## ÃƒÆ’Ã‚Â¢Ãƒâ€¦Ã‚Â¡Ãƒâ€šÃ‚Â¡ Quick Start
+## Quick Start
 
 ### 1. Clone the repository
 
@@ -49,7 +48,7 @@ cd multi-agent-skills-hub
 
 **Windows (PowerShell):**
 ```powershell
-.\install.ps1
+.\install.ps1 -Force
 ```
 
 **macOS / Linux (Bash):**
@@ -57,54 +56,53 @@ cd multi-agent-skills-hub
 chmod +x install.sh && ./install.sh
 ```
 
-The script automatically detects your home directory and creates symbolic links/NTFS junctions for:
+The installer links every skill into:
 - `~/.claude/skills` *(Claude Code)*
 - `~/.gemini/skills` & `~/.gemini/config/skills` *(Google Antigravity / Gemini CLI)*
 - `~/.agents/skills` *(OpenCode, Cursor, Codex)*
 
 ---
 
-## ÃƒÆ’Ã‚Â°Ãƒâ€¦Ã‚Â¸ÃƒÂ¢Ã¢â€šÂ¬Ã…â€œÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ The 6 Sectors
+## The 8 Sectors (64 Skills)
 
 | Sector | Focus | Key Skills & Tools |
 | :--- | :--- | :--- |
-| **01. Governance** | Sprint checkpoints, Git auto-sync, Multi-AI protocol | 
-iche-discovery (descoberta com CONTEXT.md), Sprints 10%, Git auto-sync, Multi-agent onboarding |
-| **02. Engineering & Superpowers** | Core developer workflows & rigor | `test-driven-development`, `systematic-debugging`, `writing-plans`, `executing-plans`, `subagent-driven-development`, `dispatching-parallel-agents`, `using-git-worktrees` |
-| **03. Frontend, UI & Design** | Authentic web UI & design assets | `frontend-design`, `gemini-frontend-design`, `ui-component-libraries`, `antiwebslop`, `pocket-design` (MCP), `design-taste-frontend` (modular), `theme-factory`, `canvas-design`, `algorithmic-art`, `web-artifacts-builder` |
-| **04. React, Next.js & Mobile** | High-performance fullstack patterns | `vercel-react-best-practices`, `vercel-composition-patterns`, `vercel-react-view-transitions`, `vercel-react-native-skills` |
-| **05. Security, Cloud & Deploy** | Infrastructure & cloud safety | `security-audit`, `vercel-optimize`, `deploy-to-vercel`, `vercel-cli-with-tokens` |
-| **06. Automation, AI & Knowledge** | Knowledge graph, scrapers & latency | `graphify`, `agy-fast` (MCP), `agent-browser`, `google-maps-scraper`, `skill-creator`, `writing-skills`, `diagnosing-superpowers` |
+| **01. Governança & Descoberta** | Niche discovery, Sprints 10%, Git Auto-Sync | `niche-discovery` (`CONTEXT.md`) + multi-agent rules |
+| **02. Engenharia & Superpowers** | Core workflows, TDD & parallel subagents | `using-superpowers`, `brainstorming`, `writing-plans`, `executing-plans`, `subagent-driven-development`, `systematic-debugging`, `test-driven-development`, `verification-before-completion`, `using-git-worktrees` (13 skills) |
+| **03. Frontend, UI Design & Figma** | Visual direction, typography, components & Figma | `impeccable` (`v4.12.0`), `design-taste-frontend` (`v2.5.1`), `frontend-design`, `gemini-frontend-design`, `antiwebslop`, `ui-component-libraries`, `pick-ui-library`, `figma-context` (MCP), `pocket-design` (MCP), `theme-factory`, `prototype`, `learn-taste`, `canvas-design`, `algorithmic-art` (17 skills) |
+| **04. Motion & Acabamento** | Springs, choreography, gestures & 60fps polish | **Emil Kowalski Web Motion**: `emil-design-eng`, `apple-design`, `animate`, `choreograph`, `gestures`, `animation-performance`, `animation-vocabulary`, `review-animations`, `improve-animations`, `remove-animations`, `ask-emil`, `ask-sonner` (13 skills) |
+| **05. React, Next.js & Mobile** | Rendering performance, Expo & Swift | 4 Vercel skills (`vercel-react-best-practices`, `vercel-composition-patterns`, `vercel-react-view-transitions`, `vercel-react-native-skills`) + `animate-expo`, `mobile-native`, `write-swift` (7 skills) |
+| **06. Segurança, Cloud & Deploy** | Audits & Vercel cloud optimization | `security-audit`, `vercel-optimize`, `deploy-to-vercel`, `vercel-cli-with-tokens` (4 skills) |
+| **07. QA, Browser & Testes E2E** | Real-browser verification & edge cases | `playwright-cli` (`@playwright/cli` + `@playwright/mcp`), `agent-browser`, `break-ui` (3 skills) |
+| **08. Automação, Grafo & Meta-Skills** | Context graph, MCP latency & skill authoring | `graphify`, `agy-fast` (MCP), `google-maps-scraper`, `skill-creator`, `writing-skills`, `diagnosing-superpowers` (6 skills) |
 
 ---
 
-## ÃƒÆ’Ã‚Â°Ãƒâ€¦Ã‚Â¸Ãƒâ€šÃ‚Â§Ãƒâ€šÃ‚Â  How the Knowledge Graph Works
+## Knowledge Graph Navigation
 
-Instead of reading full `.md` files blindly, your agent queries the built-in graph:
+Query rules or workflows in milliseconds without reading huge files:
 
 ```powershell
-graphify query "how to handle antiwebslop and visual design"
+graphify query "animate transitions or polish UI"
 ```
 
-The graph returns a scoped subgraph containing exact symbol definitions, cross-file relationships, and line numbers in less than 50ms, saving up to 90% in token overhead.
-
-Explore the visual graph interactively: open [`graphify-out/graph.html`](graphify-out/graph.html) in any browser!
+Interactive map: open [`graphify-out/graph.html`](graphify-out/graph.html) in any browser.
 
 ---
 
-<a name="portuguÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Âªs"></a>
-## ÃƒÆ’Ã‚Â°Ãƒâ€¦Ã‚Â¸ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â¡Ãƒâ€šÃ‚Â§ÃƒÆ’Ã‚Â°Ãƒâ€¦Ã‚Â¸ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â¡Ãƒâ€šÃ‚Â· PortuguÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Âªs
+<a name="português"></a>
+## Português
 
-O **multi-agent-skills-hub** ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â© um ecossistema modular de **41 skills de desenvolvimento** organizadas em **6 setores de engenharia**.
+O **multi-agent-skills-hub** organiza **64 skills especializadas** em **8 setores de engenharia de ponta a ponta**: da descoberta do nicho e arquitetura até UI Design, Figma MCP, Motion (Emil Kowalski), React/Mobile, Segurança, QA com Playwright e Grafo de Conhecimento.
 
-### Vantagens:
-1. **Sem inchaÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â§o de contexto:** O agente nÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â£o carrega arquivos gigantes. Ele consulta o Grafo de Conhecimento (`graphify query`) e puxa apenas a instruÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â§ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â£o necessÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¡ria.
-2. **Multi-IA Nativo:** Funciona simultaneamente no Claude Code, Antigravity, OpenCode e Cursor atravÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â©s de espelhos de links simbÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â³licos.
-3. **Design Anti-Slop:** Combina regras estÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â©ticas rigorosas com o servidor MCP `pocket-design` (ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â­cones SVG reais, fontes do Google/Fontshare e paletas OKLCH).
-4. **InstalaÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â§ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â£o em 1 Clique:** Rode `.\install.ps1` no Windows ou `./install.sh` no Mac/Linux para linkar todas as 41 skills imediatamente.
+### Como Instalar (1 Comando):
+- **Windows:** `.\install.ps1 -Force`
+- **macOS / Linux:** `chmod +x install.sh && ./install.sh`
+
+Todos os links simbólicos são criados automaticamente para **Claude Code**, **Antigravity**, **Cursor**, **OpenCode** e **Codex**.
 
 ---
 
-## ÃƒÆ’Ã‚Â°Ãƒâ€¦Ã‚Â¸ÃƒÂ¢Ã¢â€šÂ¬Ã…â€œÃƒÂ¢Ã¢â€šÂ¬Ã…Â¾ License
+## License
 
-Code and skills are distributed under the [MIT License](LICENSE) and [Apache-2.0](LICENSE) for relevant submodules.
+Code and skills follow their respective upstream open-source licenses (`MIT` / `Apache-2.0`).

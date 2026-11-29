@@ -43,19 +43,21 @@ GEMINI_ROUTER="$USER_HOME/.gemini/GEMINI.md"
 
 ROUTER_CONTENT="# Global Multi-Agent Router & Knowledge Graph
 
-> **Config Knowledge Graph**: Skills and governance are organized into 6 sectors in \`$REPO_ROOT\` with local graph in \`$REPO_ROOT/graphify-out/\`.
-> To query any rule or skill without loading raw files:
+> **Config Knowledge Graph**: Rules and $total_skills skills are organized into 8 sectors in \`$REPO_ROOT\` with local graph in \`$REPO_ROOT/graphify-out/\`.
+> Query any rule or skill without reading raw files:
 > \`\`\`bash
 > cd \"$REPO_ROOT\" && graphify query \"<topic>\" && cd -
 > \`\`\`
 
-## Active Sectors
-- **01. Governance**: Sprints 10%, Git Auto-Sync, Multi-AI Protocol.
+## Active 8 Sectors
+- **01. Governance & Discovery**: \`niche-discovery\`, Sprints 10%, Git Auto-Sync, Multi-IA Protocol.
 - **02. Engineering & Superpowers**: 13 workflow skills (TDD, debugging, execution plans, parallel subagents, code review, worktrees).
-- **03. Frontend, UI & Design**: 10 skills (frontend-design, antiwebslop, pocket-design MCP, design-taste, theme-factory, canvas-design).
-- **04. React, Next.js & Mobile**: 4 Vercel skills (react-best-practices, composition-patterns, view-transitions, react-native).
-- **05. Security, Cloud & Deploy**: 4 skills (security-audit, vercel-optimize, deploy-to-vercel, vercel-cli-with-tokens).
-- **06. Automation, AI & Knowledge**: 7 skills (graphify, agy-fast MCP, agent-browser, google-maps-scraper, skill-creator, writing-skills).
+- **03. Frontend, UI Design & Figma**: 17 skills (\`impeccable\`, \`design-taste-frontend\` v2.5.1, \`frontend-design\`, \`gemini-frontend-design\`, \`antiwebslop\`, \`ui-component-libraries\`, \`pick-ui-library\`, \`figma-context\` MCP, \`pocket-design\` MCP, \`theme-factory\`, \`prototype\`).
+- **04. Motion & Polish (Emil Kowalski)**: 13 skills (\`emil-design-eng\`, \`apple-design\`, \`animate\`, \`choreograph\`, \`gestures\`, \`animation-performance\`, \`review-animations\`, \`ask-sonner\`).
+- **05. React, Next.js & Mobile**: 7 skills (4 Vercel skills + \`animate-expo\`, \`mobile-native\`, \`write-swift\`).
+- **06. Security, Cloud & Deploy**: 4 skills (\`security-audit\`, \`vercel-optimize\`, \`deploy-to-vercel\`, \`vercel-cli-with-tokens\`).
+- **07. QA, Browser & E2E Testing**: 3 skills (\`playwright-cli\` + \`@playwright/mcp\`, \`agent-browser\`, \`break-ui\`).
+- **08. Automation, Knowledge Graph & Meta**: 6 skills (\`graphify\`, \`agy-fast\` MCP, \`google-maps-scraper\`, \`skill-creator\`, \`writing-skills\`, \`diagnosing-superpowers\`).
 "
 
 if [ ! -f "$CLAUDE_ROUTER" ]; then
@@ -68,6 +70,6 @@ if [ ! -f "$GEMINI_ROUTER" ]; then
 fi
 
 echo "=========================================================="
-echo " [SUCCESS] $total_skills skills linked across all mirrors!"
+echo " [SUCCESS] $total_skills skills linked across 8 sectors!"
 echo " Compatible with Claude Code, Antigravity, Cursor, OpenCode"
 echo "=========================================================="
