@@ -9,12 +9,84 @@ breaks a rule, it goes to "Considered and rejected" below.
 Pick **one signature pattern per page plus 2–4 quiet supporting ones**, and never let two compete
 for the same viewport. Check every entry's **Slop risk** line before shipping it.
 
+Proof and announcement elements (funding badges, avatar rows, logo strips, testimonials, stats,
+labels, product shots) are not banned; invented or careless ones are. When fixing a page, repair
+them instead of deleting them: see [repair-not-remove.md](repair-not-remove.md).
+
+## Intake
+
+Eduardo sends references: a URL, a screenshot, or both, usually from a gallery such as
+[Awwwards](https://www.awwwards.com/), Curated Design, Recent Design, Inspora or Design Spells.
+A reference is one live site or page; a library, skill or course goes under "Sources (inbox)"
+instead. Every reference enters as `saved` and moves through the same states as a source (see
+Vetting below): read the live page (`analyzed`), pull out the pattern and check it against the
+rules (`mined`), then write a numbered candidate entry citing the reference id (`candidate`).
+
+Aim new references at the gaps in [pattern-map.md](pattern-map.md): a reference earns its place
+when it shows a correct alternative to an anti-pattern that has none yet.
+
+**Captured per reference:**
+
+- **id:** `R<n>-<slug>`, e.g. `R1-studio-name-work`; the slug is the site name and page, kebab-case.
+- **URL:** the live page, not the gallery listing (keep the gallery link in **source** if useful).
+- **Source gallery:** where it was found (Awwwards, Curated Design, Recent Design, Inspora, Design Spells, other).
+- **Date:** the day it was saved (`YYYY-MM-DD`).
+- **Surface type:** landing, product marketing, portfolio, editorial, e-commerce, docs, dashboard or app UI.
+- **What's good:** one plain sentence naming the move, not the vibe ("the case-study list is a
+  plain index; hovering a row swaps the image on the right").
+- **Replaces:** the anti-pattern numbers this reference shows a correct alternative to.
+- **Clash check:** every anti-pattern the page itself commits, with the result: `clear`,
+  `kept with caveat` (the move is good, the page also ships #N; the entry drops that part), or
+  `rejected` (the move itself is the anti-pattern; log it under "Considered and rejected").
+- **Status:** `saved` on arrival, then `analyzed`, `mined`, `candidate`, `vetted`.
+
+**Screenshots stay out of the repo.** Gallery screenshots and site imagery are third-party
+copyright. Keep them privately outside the repo (on the box: `/workspace/premium-refs/<id>/`,
+with a `notes.md`). The repo keeps only the URL and a written description in our own words; it
+never copies the site's code, copy or assets. Describe the pattern well enough that it can be
+built without the image.
+
+### Reference inbox
+
+| id | URL | Source gallery | Date | Surface | What's good | Replaces | Clash check | Status |
+|---|---|---|---|---|---|---|---|---|
+| R1-beacon-home | <https://www.beaconholdings.com/> | screenshot, gallery unknown | 2026-10-30 | landing | A flat two-colour brand system (off-white ground, one saturated red) with the wordmark set huge at the base of the hero, bleeding off the edge, so the logo is the hero's main shape. | #1, #5, #13, #14 | kept with caveat: off-white ground sits near #5 (accent is pure red, not terracotta); the wordmark passes #34's size cap only because it is the logo itself | analyzed |
+| R2-quantinium-home | <https://quantinium.cc/> (hero copy since changed) | screenshot, gallery unknown | 2026-10-30 | landing | A short metadata line across the top and copy pinned to the corners around one central object, followed by feature cards drawn in one consistent line-illustration style instead of icon tiles. | #14, #16, #43 | kept with caveat: cards sit inside a rounded container (#10, drop the container); the particle sphere is close to #68 | analyzed |
+| R3-rulebase-home | <https://rulebase.co/> (hero since changed) | screenshot, gallery unknown | 2026-10-30 | product marketing | The hero's main visual is a large real product screen with believable report content (counts, severity split, findings, tabs), not a mockup. | #13, #42 | kept with caveat: generic 'Get Started' (#21); the painterly landscape behind it must be commissioned art, not a generic AI landscape (#68) | analyzed |
+| R4-arantxa-barcia-home | <https://www.arantxabarcia.com/> | screenshot, gallery unknown | 2026-10-30 | portfolio | The person's full name set large as the identity, role and city in small mono caps, and a real portrait cropped by the fold so the next section is implied without a scroll cue. | #23, #39, #68 | kept with caveat: #44 italic serif display; allowed here only because it is the name itself, not an accent word (#59 does not apply) | analyzed |
+| R5-metricra-agent-crew | <https://motionsites.org/prompts/agent-crew> (prompt template; Metricra is its fictional brand) | MotionSites | 2026-10-30 | landing | One hand-drawn concept illustration makes the product idea literal (the AI agents are passengers in an airplane's windows, one picked out in the accent colour) instead of a dashboard or 3D asset. | #42, #68 | kept with caveat: handwritten eyebrow above the headline (#24); a sold prompt template, so check the result does not join #61 monoculture | analyzed |
+| R6-wegonorth-home | <https://wegonorth.co.uk/> (hero since changed) | screenshot, gallery unknown | 2026-10-30 | landing | The headline is split left and right around one central visual, and the secondary action is a real contact email printed in the hero. | #8, #21 | kept with caveat: trailing-period wordmark (#36); faint perspective grid (#46, #60); corner-bracket CTA styling | analyzed |
+| R7-frostbreak-home | unknown (screenshot only) | screenshot, gallery unknown | 2026-10-30 | landing | One hero asset that literally acts out the brand claim (a shattered form held together behind 'hard to break'). | #68 | kept with caveat: 'SCROLL' cue (#39); particles over the subhead hurt legibility; textured headline fill near #2; a CGI shatter can itself become #68 | analyzed |
+| R8-stacker-home | <https://www.stackerhq.com/> (2025 version; page since changed) | screenshot, gallery unknown | 2026-10-30 | product marketing | A long statement paragraph that fills from muted to ink as you scroll (already candidate 4, Scroll-paced statement reveal). | #9 | kept with caveat: blue gradient glow (#1); 'effortlessly' (#20); '+88,500 teams' unsourced (#22); faded logo strip (#22, #29); tilted UI shot (#42 unless real) | analyzed |
+| R9-mindcloud-home | <https://mindcloud.co/> | screenshot, gallery unknown | 2026-10-30 | landing | A prompt box is the hero's primary action, and the proof line is a checkable ranking (an Inc. 5000 position with a 'Read more' link). | #21, #22 | kept with caveat: gradient glow background (#1, #47); pill above the headline (#12, #24, repair rather than remove); two-tone headline; logo row needs real permission and links (#22) | analyzed |
+| R10-incredible-home | <https://www.incredible.one/> (hero since changed) | screenshot, gallery unknown | 2026-10-30 | landing | — | — | rejected: funding pill above the headline (#24, #41), '10k+ users' avatar cluster (#12, #22), glass prompt box (#3), generic golden-hour field photo (#68), logo wall (#22), two-tone serif headline with a typo, cream ground (#5) | analyzed |
+| R11-efficense-home | <https://www.efficense.com/> | screenshot, gallery unknown | 2026-10-30 | product marketing | — | — | rejected: grid-line background (#46), floating UI cards (#42), avatar stack (#12), icon orbit (#16), toggle eyebrow above the headline (#24) | analyzed |
+| R12-kavana-home | unknown (screenshot only) | screenshot, gallery unknown | 2026-10-30 | landing | — | — | rejected: gradient headline (#2), neon cubes on black (#6), glow (#47), generic 3D track (#68), 'Empowering', 'cutting-edge', 'seamlessly', 'revolutionize' (#20), 'powered by' badge (#24) | analyzed |
+| R13-beew-home | <https://beew.studio/> | screenshot, gallery unknown | 2026-10-30 | landing | — | — | rejected: blurred gradient form (#4, #47), tag pills above the headline (#24), client logo marquee (#22, #29); worth noting: the press card with a real team photo and a funding headline is a fair proof form (typo 'as raised') | analyzed |
+
+R1–R13 are hero sections Eduardo sent as screenshots on 2026-10-30; the images live off-repo in
+`/workspace/premium-refs/<id>/`. Rejected rows keep "—" for the move and list what the page
+commits. No row is a candidate yet; mining comes next. Pattern-map gaps these rows speak to are
+listed under "References on file" in [pattern-map.md](pattern-map.md).
+
+### Reference template
+
+```markdown
+| R<n>-<slug> | https://… | Awwwards | YYYY-MM-DD | landing | One plain sentence naming the move. | #7, #24 | #3 kept with caveat (frosted nav dropped) | saved |
+```
+
+When the reference is mined, its pattern becomes a numbered entry under "Candidates" (entry
+template below) whose **Source** line cites the reference id, e.g. `Reference R1-studio-name-work`.
+If a candidate for the same move already exists, add the id to that entry's **Source** line
+instead of writing a second entry.
+
 ## Vetting
 
 Patterns move through five states. Only an eval run (see the repo's `eval/`) promotes a candidate;
 taste debates do not.
 
-1. **saved:** a source is logged in the inbox below, with link, date, license and why it's here.
+1. **saved:** a source is logged in "Sources (inbox)", or a reference in the "Reference inbox"
+   above, with link, date, license (sources) or gallery (references) and why it's here.
 2. **analyzed:** the source has been read in full; its license and claims are checked.
 3. **mined:** its patterns were extracted, checked against anti-patterns and craft, and either
    written up as candidates or listed under "Considered and rejected".
@@ -36,6 +108,8 @@ taste debates do not.
 ```
 
 ## Sources (inbox)
+
+Libraries, skills and courses that hold many patterns. Single sites go in the Reference inbox above.
 
 ### MotionSites skill (Viktor Oddy): `mined`
 
