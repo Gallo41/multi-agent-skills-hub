@@ -78,20 +78,20 @@
     "semantic_hash": "949696fa952c33b9ac59bee0bba62a6e"
   },
   "03-frontend-ui-design/skills/antiwebslop/scripts/cursor-hook.mjs": {
-    "mtime": 1793223582.60972,
-    "seen": 1794997596.4799519,
+    "mtime": 1796213301.6408088,
+    "seen": 1796213449.5633636,
     "ast_hash": "6410126f65415a93147eb375e17ba8f8",
     "semantic_hash": "6410126f65415a93147eb375e17ba8f8"
   },
   "03-frontend-ui-design/skills/antiwebslop/scripts/install-cursor-hook.mjs": {
-    "mtime": 1793223582.6112247,
-    "seen": 1794997596.4799538,
+    "mtime": 1796213301.6418128,
+    "seen": 1796213449.5633664,
     "ast_hash": "9ae5da2e4e354f02abc92750379996de",
     "semantic_hash": "9ae5da2e4e354f02abc92750379996de"
   },
   "03-frontend-ui-design/skills/antiwebslop/scripts/slop-lint.mjs": {
-    "mtime": 1793223582.6122372,
-    "seen": 1794997596.4799552,
+    "mtime": 1796213301.6428056,
+    "seen": 1796213449.5633688,
     "ast_hash": "4ceff75cdba0be504ee574723e10ce3e",
     "semantic_hash": "4ceff75cdba0be504ee574723e10ce3e"
   },
@@ -396,9 +396,9 @@
     "semantic_hash": "0ea038083c317796a89b557012214ea6"
   },
   "03-frontend-ui-design/SETOR.md": {
-    "mtime": 1795988560.9601867,
-    "seen": 1795988818.5537345,
-    "ast_hash": "2fc6798423a80be03e0e5d1039982b06",
+    "mtime": 1796214898.0041041,
+    "seen": 1796214997.79633,
+    "ast_hash": "8b1f205692d3c02fabe963befa35c127",
     "semantic_hash": ""
   },
   "03-frontend-ui-design/regras/compatibilidade-windows-ui.md": {
@@ -408,9 +408,9 @@
     "semantic_hash": "5aca337cd1752f468622bb8b3f15e5aa"
   },
   "03-frontend-ui-design/regras/matriz-decisao-visual.md": {
-    "mtime": 1795988562.0205803,
-    "seen": 1795988818.5537424,
-    "ast_hash": "47ada6f2b674149d94d1895a7167b45a",
+    "mtime": 1796214899.3158543,
+    "seen": 1796214997.7963336,
+    "ast_hash": "e354618a9fa8f0fdb3f57790b26497ea",
     "semantic_hash": ""
   },
   "03-frontend-ui-design/skills/algorithmic-art/LICENSE.txt": {
@@ -432,80 +432,80 @@
     "semantic_hash": "ecb8ab7b293bc9e74bef130133260638"
   },
   "03-frontend-ui-design/skills/antiwebslop/SKILL.md": {
-    "mtime": 1793223582.602116,
-    "seen": 1794997596.4804754,
-    "ast_hash": "d3eb9988d907a3323b0c9dcc42295abc",
-    "semantic_hash": "d3eb9988d907a3323b0c9dcc42295abc"
+    "mtime": 1796213301.6292884,
+    "seen": 1796213449.5639443,
+    "ast_hash": "417760e7fcb56816e1d5edb3d7d625ee",
+    "semantic_hash": ""
   },
   "03-frontend-ui-design/skills/antiwebslop/references/anti-patterns.md": {
-    "mtime": 1793223582.6032712,
-    "seen": 1794997596.4804766,
-    "ast_hash": "5e483850ccbe07c5d24f245d8051a480",
-    "semantic_hash": "5e483850ccbe07c5d24f245d8051a480"
+    "mtime": 1796213301.630287,
+    "seen": 1796213449.5639465,
+    "ast_hash": "a8121b0bb09329deecc61d343ed435b8",
+    "semantic_hash": ""
   },
   "03-frontend-ui-design/skills/antiwebslop/references/craft.md": {
-    "mtime": 1793223582.6032712,
-    "seen": 1794997596.4804783,
+    "mtime": 1796213301.6312864,
+    "seen": 1796213449.5639484,
     "ast_hash": "49584cef13a91289a463e92ef36f9584",
     "semantic_hash": "49584cef13a91289a463e92ef36f9584"
   },
   "03-frontend-ui-design/skills/antiwebslop/references/decision-log.md": {
-    "mtime": 1793223582.6042793,
-    "seen": 1794997596.4804797,
+    "mtime": 1796213301.6312864,
+    "seen": 1796213449.56395,
     "ast_hash": "e37307b6b7579b79390c6203d1e376c5",
     "semantic_hash": "e37307b6b7579b79390c6203d1e376c5"
   },
   "03-frontend-ui-design/skills/antiwebslop/references/design-md-contract.md": {
-    "mtime": 1793223582.605278,
-    "seen": 1794997596.4804819,
-    "ast_hash": "090e1d24de193623ca63aaff50503bd3",
-    "semantic_hash": "090e1d24de193623ca63aaff50503bd3"
+    "mtime": 1796213301.6322923,
+    "seen": 1796213449.5639522,
+    "ast_hash": "375e80fdf363acff10dfcb0d3f99c03b",
+    "semantic_hash": ""
   },
   "03-frontend-ui-design/skills/antiwebslop/references/dials.md": {
-    "mtime": 1793223582.605278,
-    "seen": 1794997596.4804833,
+    "mtime": 1796213301.6332867,
+    "seen": 1796213449.5639539,
     "ast_hash": "f1e82da3bb79e9aa419638c3a0864241",
     "semantic_hash": "f1e82da3bb79e9aa419638c3a0864241"
   },
   "03-frontend-ui-design/skills/antiwebslop/references/examples.md": {
-    "mtime": 1793223582.6062791,
-    "seen": 1794997596.480485,
+    "mtime": 1796213301.6342902,
+    "seen": 1796213449.5639558,
     "ast_hash": "5d99b093738f56f579c550bd72d660b3",
     "semantic_hash": "5d99b093738f56f579c550bd72d660b3"
   },
   "03-frontend-ui-design/skills/antiwebslop/references/image-to-code.md": {
-    "mtime": 1793223582.6062791,
-    "seen": 1794997596.4804866,
+    "mtime": 1796213301.6342902,
+    "seen": 1796213449.5639572,
     "ast_hash": "94b55b323a2505c1e010fa0e7154c6fa",
     "semantic_hash": "94b55b323a2505c1e010fa0e7154c6fa"
   },
   "03-frontend-ui-design/skills/antiwebslop/references/premium-patterns.md": {
-    "mtime": 1793223582.6077137,
-    "seen": 1794997596.4804883,
-    "ast_hash": "407b4d72c5f4664738e6689092027fff",
-    "semantic_hash": "407b4d72c5f4664738e6689092027fff"
+    "mtime": 1796213301.6372902,
+    "seen": 1796213449.5639617,
+    "ast_hash": "a4862bfe2417c81363d8c895ed9214ea",
+    "semantic_hash": ""
   },
   "03-frontend-ui-design/skills/antiwebslop/references/sources-and-scope.md": {
-    "mtime": 1793223582.6077137,
-    "seen": 1794997596.48049,
+    "mtime": 1796213301.638287,
+    "seen": 1796213449.563966,
     "ast_hash": "4e7a91eaf5d72586ede4edf30259971b",
     "semantic_hash": "4e7a91eaf5d72586ede4edf30259971b"
   },
   "03-frontend-ui-design/skills/antiwebslop/references/visual-qa-playwright.md": {
-    "mtime": 1793223582.608722,
-    "seen": 1794997596.4804916,
+    "mtime": 1796213301.6392868,
+    "seen": 1796213449.5639677,
     "ast_hash": "c9d2cbc7a3d102dc0f901fee0578b8d1",
     "semantic_hash": "c9d2cbc7a3d102dc0f901fee0578b8d1"
   },
   "03-frontend-ui-design/skills/antiwebslop/references/web-interface-guidelines.md": {
-    "mtime": 1793223582.60972,
-    "seen": 1794997596.4804933,
+    "mtime": 1796213301.6397963,
+    "seen": 1796213449.5639699,
     "ast_hash": "0c3a2aea0aff13e8ae8340784be16656",
     "semantic_hash": "0c3a2aea0aff13e8ae8340784be16656"
   },
   "03-frontend-ui-design/skills/antiwebslop/templates/DESIGN.template.md": {
-    "mtime": 1793223582.6137328,
-    "seen": 1794997596.4804947,
+    "mtime": 1796213301.6448085,
+    "seen": 1796213449.5639715,
     "ast_hash": "8bb164a452f9e668cad45efc739dc1ff",
     "semantic_hash": "8bb164a452f9e668cad45efc739dc1ff"
   },
@@ -846,10 +846,10 @@
     "semantic_hash": "c33e090026d10372bd5789aad5354451"
   },
   "03-frontend-ui-design/skills/web-design-guidelines/SKILL.md": {
-    "mtime": 1792535418.6333086,
-    "seen": 1794997596.480601,
-    "ast_hash": "8d96a7f6f0c5e1908bab8faf8cd2f9b4",
-    "semantic_hash": "8d96a7f6f0c5e1908bab8faf8cd2f9b4"
+    "mtime": 1796214793.6639397,
+    "seen": 1796214997.796687,
+    "ast_hash": "27fce494c183ec5fa6dd46c543e649f2",
+    "semantic_hash": ""
   },
   "03-frontend-ui-design/skills/writing-guidelines/SKILL.md": {
     "mtime": 1792535418.6343846,
@@ -4701,6 +4701,114 @@
     "mtime": 1794348463.495216,
     "seen": 1795988818.5559444,
     "ast_hash": "80f6a92e24288d122359e207b68a03b7",
+    "semantic_hash": ""
+  },
+  "03-frontend-ui-design/skills/antiwebslop/references/pattern-map.md": {
+    "mtime": 1796213301.635291,
+    "seen": 1796213449.5639598,
+    "ast_hash": "167eb01adcf920fb64d3ef36c8217c7b",
+    "semantic_hash": ""
+  },
+  "03-frontend-ui-design/skills/antiwebslop/references/repair-not-remove.md": {
+    "mtime": 1796213301.638287,
+    "seen": 1796213449.563964,
+    "ast_hash": "003c87b8ff652a2c9b3fdece2a3d9a40",
+    "semantic_hash": ""
+  },
+  "03-frontend-ui-design/skills/anti-ui-slop/MANIFEST.json": {
+    "mtime": 1796214792.4577584,
+    "seen": 1796214997.7958465,
+    "ast_hash": "897b02bf678a03e8a24214ebe533fab5",
+    "semantic_hash": ""
+  },
+  "03-frontend-ui-design/skills/anti-ui-slop/MODIFICATIONS.md": {
+    "mtime": 1796214792.4587715,
+    "seen": 1796214997.79634,
+    "ast_hash": "2995cd28d06e7dc6998b63903126fd9c",
+    "semantic_hash": ""
+  },
+  "03-frontend-ui-design/skills/anti-ui-slop/SKILL.md": {
+    "mtime": 1796214792.4587715,
+    "seen": 1796214997.7963414,
+    "ast_hash": "ecb3ac670cb0fd2a8cc536f9ade4626c",
+    "semantic_hash": ""
+  },
+  "03-frontend-ui-design/skills/anti-ui-slop/agents/openai.yaml": {
+    "mtime": 1796214792.4597719,
+    "seen": 1796214997.796347,
+    "ast_hash": "f10f033511a70234201b1e5cdb33a007",
+    "semantic_hash": ""
+  },
+  "03-frontend-ui-design/skills/anti-ui-slop/reference/audit.md": {
+    "mtime": 1796214792.4607677,
+    "seen": 1796214997.7963483,
+    "ast_hash": "a6bb0da871613d62cfe678506750c066",
+    "semantic_hash": ""
+  },
+  "03-frontend-ui-design/skills/anti-ui-slop/reference/craft.md": {
+    "mtime": 1796214792.4607677,
+    "seen": 1796214997.7963498,
+    "ast_hash": "df59a8c7ca37b0852ba71c3d50e72ac7",
+    "semantic_hash": ""
+  },
+  "03-frontend-ui-design/skills/anti-ui-slop/reference/distill.md": {
+    "mtime": 1796214792.4617643,
+    "seen": 1796214997.7963512,
+    "ast_hash": "e53078ee07788067c28662a9573e4ebc",
+    "semantic_hash": ""
+  },
+  "03-frontend-ui-design/skills/anti-ui-slop/reference/ios.md": {
+    "mtime": 1796214792.4617643,
+    "seen": 1796214997.7963526,
+    "ast_hash": "e7d63f24b49254c2aae13fec1fa47b23",
+    "semantic_hash": ""
+  },
+  "03-frontend-ui-design/skills/anti-ui-slop/reference/new-work.md": {
+    "mtime": 1796214792.4617643,
+    "seen": 1796214997.7963538,
+    "ast_hash": "ccfe58240747f14e5e7cf8e3ec647388",
+    "semantic_hash": ""
+  },
+  "03-frontend-ui-design/skills/anti-ui-slop/reference/operate.md": {
+    "mtime": 1796214792.4627779,
+    "seen": 1796214997.7963552,
+    "ast_hash": "5e6bc82ec5cd591f7cced8dd006aa617",
+    "semantic_hash": ""
+  },
+  "03-frontend-ui-design/skills/anti-ui-slop/reference/overdrive.md": {
+    "mtime": 1796214792.463767,
+    "seen": 1796214997.7963564,
+    "ast_hash": "50692a06e37799fac3e1b4c6b7b03c6e",
+    "semantic_hash": ""
+  },
+  "03-frontend-ui-design/skills/anti-ui-slop/reference/polish.md": {
+    "mtime": 1796214792.463767,
+    "seen": 1796214997.7963574,
+    "ast_hash": "c2071b3f17f53354735a2c9b43215de1",
+    "semantic_hash": ""
+  },
+  "03-frontend-ui-design/skills/anti-ui-slop/references/uizze-reference-policy.md": {
+    "mtime": 1796214792.4647598,
+    "seen": 1796214997.7963586,
+    "ast_hash": "fafed1017ddb64c94c0186ca51318f5f",
+    "semantic_hash": ""
+  },
+  "03-frontend-ui-design/skills/thinkui-anti-slop/SKILL.md": {
+    "mtime": 1795057200.0,
+    "seen": 1796214997.7966726,
+    "ast_hash": "1a07fe829a71111307b19f6c30742281",
+    "semantic_hash": ""
+  },
+  "03-frontend-ui-design/skills/thinkui/SKILL.md": {
+    "mtime": 1767236400.0,
+    "seen": 1796214997.796674,
+    "ast_hash": "c36b45a45195714461764eaa128e6ace",
+    "semantic_hash": ""
+  },
+  "03-frontend-ui-design/skills/web-design-guidelines/references/command.md": {
+    "mtime": 1796214793.6649387,
+    "seen": 1796214997.796688,
+    "ast_hash": "00f8c5c9a14f7d22a551c4ff26c0bb19",
     "semantic_hash": ""
   }
 }

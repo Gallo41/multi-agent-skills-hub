@@ -6,7 +6,7 @@
 *Native compatibility for Claude Code, Google Antigravity, OpenCode, Cursor, and Codex.*
 
 [![License](https://img.shields.io/badge/license-MIT%2FApache--2.0-blue.svg)](#license)
-[![Skills Count](https://img.shields.io/badge/skills-64%20active-success.svg)](#the-8-sectors)
+[![Skills Count](https://img.shields.io/badge/skills-67%20active-success.svg)](#the-8-sectors)
 [![Sectors](https://img.shields.io/badge/sectors-8%20domains-orange.svg)](#the-8-sectors)
 [![Cross-Platform](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey.svg)](#quick-start)
 
@@ -22,15 +22,15 @@
 Dumping dozens of unindexed `.md` files into an AI agent's context causes severe degradation:
 1. **Context Bloat:** Thousands of irrelevant tokens loaded on every turn.
 2. **Slow Tool Loops:** Serial file reads and shell searches burning 6–8s per round-trip.
-3. **AI Slop & Generic Motion:** Cliché layouts, invented `<button>` styles, and mechanical animations.
+3. **AI Slop & Generic Motion:** Cliché layouts, invented `<button>` styles, missing states, and mechanical animations.
 4. **Tool Fragmentation:** Re-configuring Claude Code, Antigravity, and Cursor separately.
 
 ## The Architecture: 8 Engineering Sectors + Knowledge Graph
 
-`multi-agent-skills-hub` organizes **64 specialized skills** across **8 lifecycle domains**, indexed by a local **Knowledge Graph (Graphify)**:
+`multi-agent-skills-hub` organizes **67 specialized skills** across **8 lifecycle domains**, indexed by a local **Knowledge Graph (Graphify)**:
 
 - **Zero Context Clutter:** Agents query the local graph (`graphify query`) to load only relevant rules.
-- **Complete Design-to-QA Stack:** Pairs Figma MCP (`GLips/Figma-Context-MCP`), `impeccable` (`v4.12.0`), `taste-skill` (`v2.5.1`), Emil Kowalski's motion engineering suite (`emilkowalski/skills`), 10 curated UI component registries (`ui-component-libraries`), and real-browser Playwright QA (`@playwright/cli` + `@playwright/mcp`).
+- **Anti-Slop Stack:** Combines `impeccable` (`v4.12.0`), `anti-ui-slop` (`uizze`), `thinkui-anti-slop`, `thinkui`, `taste-skill` (`v2.5.1`), `antiwebslop`, Vercel `web-design-guidelines` (`v1.1.0`), Emil Kowalski's motion engineering suite (`emilkowalski/skills`), 10 curated UI component registries, Figma MCP (`GLips/Figma-Context-MCP`), and Playwright QA (`@playwright/cli` + `@playwright/mcp`).
 - **Single Source of Truth:** Canonical symlinks / NTFS junctions link `~/.claude/skills`, `~/.gemini/skills`, and `~/.agents/skills` to the exact same folder without duplicating files.
 
 ---
@@ -63,13 +63,13 @@ The installer links every skill into:
 
 ---
 
-## The 8 Sectors (64 Skills)
+## The 8 Sectors (67 Skills)
 
 | Sector | Focus | Key Skills & Tools |
 | :--- | :--- | :--- |
 | **01. Governança & Descoberta** | Niche discovery, Sprints 10%, Git Auto-Sync | `niche-discovery` (`CONTEXT.md`) + multi-agent rules |
 | **02. Engenharia & Superpowers** | Core workflows, TDD & parallel subagents | `using-superpowers`, `brainstorming`, `writing-plans`, `executing-plans`, `subagent-driven-development`, `systematic-debugging`, `test-driven-development`, `verification-before-completion`, `using-git-worktrees` (13 skills) |
-| **03. Frontend, UI Design & Figma** | Visual direction, typography, components & Figma | `impeccable` (`v4.12.0`), `design-taste-frontend` (`v2.5.1`), `frontend-design`, `gemini-frontend-design`, `antiwebslop`, `ui-component-libraries`, `pick-ui-library`, `figma-context` (MCP), `pocket-design` (MCP), `theme-factory`, `prototype`, `learn-taste`, `canvas-design`, `algorithmic-art` (17 skills) |
+| **03. Frontend, UI Design & Anti-Slop** | Anti-slop gates, visual direction, components & Figma | `impeccable` (`v4.12.0`), `anti-ui-slop`, `thinkui-anti-slop`, `thinkui`, `design-taste-frontend` (`v2.5.1`), `frontend-design`, `gemini-frontend-design`, `antiwebslop`, `ui-component-libraries`, `pick-ui-library`, `figma-context` (MCP), `pocket-design` (MCP), `theme-factory`, `web-design-guidelines` (`v1.1.0`), `prototype`, `learn-taste`, `canvas-design`, `algorithmic-art` (20 skills) |
 | **04. Motion & Acabamento** | Springs, choreography, gestures & 60fps polish | **Emil Kowalski Web Motion**: `emil-design-eng`, `apple-design`, `animate`, `choreograph`, `gestures`, `animation-performance`, `animation-vocabulary`, `review-animations`, `improve-animations`, `remove-animations`, `ask-emil`, `ask-sonner` (13 skills) |
 | **05. React, Next.js & Mobile** | Rendering performance, Expo & Swift | 4 Vercel skills (`vercel-react-best-practices`, `vercel-composition-patterns`, `vercel-react-view-transitions`, `vercel-react-native-skills`) + `animate-expo`, `mobile-native`, `write-swift` (7 skills) |
 | **06. Segurança, Cloud & Deploy** | Audits & Vercel cloud optimization | `security-audit`, `vercel-optimize`, `deploy-to-vercel`, `vercel-cli-with-tokens` (4 skills) |
@@ -83,7 +83,7 @@ The installer links every skill into:
 Query rules or workflows in milliseconds without reading huge files:
 
 ```powershell
-graphify query "animate transitions or polish UI"
+graphify query "anti ui slop and visual polish"
 ```
 
 Interactive map: open [`graphify-out/graph.html`](graphify-out/graph.html) in any browser.
@@ -93,7 +93,7 @@ Interactive map: open [`graphify-out/graph.html`](graphify-out/graph.html) in an
 <a name="português"></a>
 ## Português
 
-O **multi-agent-skills-hub** organiza **64 skills especializadas** em **8 setores de engenharia de ponta a ponta**: da descoberta do nicho e arquitetura até UI Design, Figma MCP, Motion (Emil Kowalski), React/Mobile, Segurança, QA com Playwright e Grafo de Conhecimento.
+O **multi-agent-skills-hub** organiza **67 skills especializadas** em **8 setores de engenharia de ponta a ponta**: da descoberta do nicho e arquitetura até UI Design Anti-Slop, Figma MCP, Motion (Emil Kowalski), React/Mobile, Segurança, QA com Playwright e Grafo de Conhecimento.
 
 ### Como Instalar (1 Comando):
 - **Windows:** `.\install.ps1 -Force`

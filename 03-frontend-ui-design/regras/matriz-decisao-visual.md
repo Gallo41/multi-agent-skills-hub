@@ -4,11 +4,11 @@ Ao trabalhar em interfaces, design systems ou peças visuais, cite explicitament
 
 | Cenário / Necessidade | Combinação Recomendada | Observação Chave |
 | :--- | :--- | :--- |
+| **Projeto já existente com "cara de IA" (auditoria & resgate)** | `anti-ui-slop` + `impeccable` (`critique`, `audit`, `polish`) + `thinkui-anti-slop` + `web-design-guidelines` | Rodar diagnóstico dos 68 anti-patterns (`antiwebslop` / `impeccable`), cortar excessos (`distill`), definir 1 elemento dominante e cobrir estados vazios/erro/overflow. |
 | **Partindo de um link/layout do Figma** | `figma-context` + `ui-component-libraries` | Extrai layout e tokens via `get_figma_data` (MCP `figma`) e mapeia para shadcn/Base UI/Coss UI em vez de `div`s absolutas. |
-| **Landing page / site institucional de alto nível** | `design-taste-frontend` (`v2.5.1`) + `impeccable` (modo `Persuade`) | `design-taste-frontend` traz sistema completo com fotos curadas e finish gate; `impeccable` refina tipografia (`typeset`), hierarquia e slop. |
-| **Dashboard / Admin / App UI densa** | `impeccable` (modo `Operate`) + `ui-component-libraries` + `design-taste-frontend/references/app-screens.md` | Priorizar escaneabilidade, bordas sutis, tabelas/filtros Kibo/Coss e checagem de estados vazios/erro. |
+| **Landing page / site institucional do zero** | `design-taste-frontend` (`v2.5.1`) + `impeccable` (modo `Persuade`) | `design-taste-frontend` traz sistema completo com fotos curadas e finish gate; `impeccable` refina tipografia (`typeset`), hierarquia e slop. |
+| **Dashboard / Admin / App UI densa** | `impeccable` (modo `Operate`) + `anti-ui-slop` (`operate`) + `ui-component-libraries` + `design-taste-frontend/references/app-screens.md` | Priorizar escaneabilidade, bordas sutis, tabelas/filtros Kibo/Coss e checagem de estados `Empty`, `Loading`, `Error`, `Overflow`. |
 | **Site criativo ou direção sob medida sem templates** | `frontend-design` + `gemini-frontend-design` + `antiwebslop` | Disciplina estrita de 3 tamanhos tipográficos, abandono do split 50/50 e paletas fora do clichê bege/neon. |
-| **Refinar, polir ou auditar tela existente** | `impeccable` (`critique`, `audit`, `polish`, `bolder`, `quieter`, `distill`) + `learn-taste` | Ao corrigir preferências estéticas na sessão, persistir a regra em `DESIGN.md` via `learn-taste`. |
 | **Escolher componentes / ícones / paletas / protótipos** | `ui-component-libraries` + `pick-ui-library` + `pocket-design` (MCP) + `prototype` | Nunca inventar botão ou modal do zero; para explorar opções visuais rápidas, usar `prototype`. |
 | **Aplicar paleta pronta / temas** | `theme-factory` + `pocket-design` (`make_palette`, `check_contrast`) | 10 temas prontos em `themes/*.md` + validação WCAG AA/APCA. |
 | **App React + shadcn/ui multi-tela em arquivo único** | `web-artifacts-builder` | **Não usar** para HTML simples (ver `compatibilidade-windows-ui.md` para Git Bash + `pnpm`). |

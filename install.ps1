@@ -1,8 +1,8 @@
-﻿<#
+<#
 .SYNOPSIS
   multi-agent-skills-hub One-Click Installer for Windows
 .DESCRIPTION
-  Links all 64 skills across 8 sectors into Claude Code, Antigravity, OpenCode, and Cursor
+  Links all 67 skills across 8 sectors into Claude Code, Antigravity, OpenCode, and Cursor
   using canonical NTFS Junctions (no admin rights required).
 #>
 
@@ -78,7 +78,7 @@ $routerTemplate = @"
 ## Active 8 Sectors
 - **01. Governança & Descoberta**: `niche-discovery` (`CONTEXT.md`), Sprints 10%, Git Auto-Sync, Multi-IA Protocol.
 - **02. Engenharia & Superpowers**: 13 workflow skills (TDD, debugging, plans, parallel subagents, code review, worktrees).
-- **03. Frontend, UI Design & Figma**: 17 skills (`impeccable`, `design-taste-frontend` v2.5.1, `frontend-design`, `gemini-frontend-design`, `antiwebslop`, `ui-component-libraries`, `pick-ui-library`, `figma-context` MCP, `pocket-design` MCP, `theme-factory`, `prototype`, `learn-taste`).
+- **03. Frontend, UI Design & Figma**: 20 skills (`impeccable`, `design-taste-frontend` v2.5.1, `frontend-design`, `gemini-frontend-design`, `antiwebslop`, `ui-component-libraries`, `pick-ui-library`, `figma-context` MCP, `pocket-design` MCP, `theme-factory`, `prototype`, `learn-taste`).
 - **04. Motion & Acabamento**: 13 Emil Kowalski skills (`emil-design-eng`, `apple-design`, `animate`, `choreograph`, `gestures`, `animation-performance`, `review-animations`, `ask-emil`, `ask-sonner`).
 - **05. React, Next.js & Mobile**: 7 skills (4 Vercel skills + `animate-expo`, `mobile-native`, `write-swift`).
 - **06. Segurança, Cloud & Deploy**: 4 skills (`security-audit`, `vercel-optimize`, `deploy-to-vercel`, `vercel-cli-with-tokens`).

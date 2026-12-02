@@ -52,7 +52,7 @@ ROUTER_CONTENT="# Global Multi-Agent Router & Knowledge Graph
 ## Active 8 Sectors
 - **01. Governance & Discovery**: \`niche-discovery\`, Sprints 10%, Git Auto-Sync, Multi-IA Protocol.
 - **02. Engineering & Superpowers**: 13 workflow skills (TDD, debugging, execution plans, parallel subagents, code review, worktrees).
-- **03. Frontend, UI Design & Figma**: 17 skills (\`impeccable\`, \`design-taste-frontend\` v2.5.1, \`frontend-design\`, \`gemini-frontend-design\`, \`antiwebslop\`, \`ui-component-libraries\`, \`pick-ui-library\`, \`figma-context\` MCP, \`pocket-design\` MCP, \`theme-factory\`, \`prototype\`).
+- **03. Frontend, UI Design & Figma**: 20 skills (\`impeccable\`, \`design-taste-frontend\` v2.5.1, \`frontend-design\`, \`gemini-frontend-design\`, \`antiwebslop\`, \`ui-component-libraries\`, \`pick-ui-library\`, \`figma-context\` MCP, \`pocket-design\` MCP, \`theme-factory\`, \`prototype\`).
 - **04. Motion & Polish (Emil Kowalski)**: 13 skills (\`emil-design-eng\`, \`apple-design\`, \`animate\`, \`choreograph\`, \`gestures\`, \`animation-performance\`, \`review-animations\`, \`ask-sonner\`).
 - **05. React, Next.js & Mobile**: 7 skills (4 Vercel skills + \`animate-expo\`, \`mobile-native\`, \`write-swift\`).
 - **06. Security, Cloud & Deploy**: 4 skills (\`security-audit\`, \`vercel-optimize\`, \`deploy-to-vercel\`, \`vercel-cli-with-tokens\`).

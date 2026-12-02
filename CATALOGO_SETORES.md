@@ -33,29 +33,32 @@
   12. [`using-git-worktrees`](./setores/02-engenharia-superpowers/skills/using-git-worktrees/SKILL.md) — Branches isoladas em worktrees.
   13. [`finishing-a-development-branch`](./setores/02-engenharia-superpowers/skills/finishing-a-development-branch/SKILL.md) — Fechamento/merge de branch.
 
-## Setor 03 — Frontend, UI Design, Sistemas & Figma (`setores/03-frontend-ui-design/`)
+## Setor 03 — Frontend, UI Design, Anti-Slop, Sistemas & Figma (`setores/03-frontend-ui-design/`)
 - **Visão Geral**: [`SETOR.md`](./setores/03-frontend-ui-design/SETOR.md)
 - **Regras**:
   - [`regras/matriz-decisao-visual.md`](./setores/03-frontend-ui-design/regras/matriz-decisao-visual.md)
   - [`regras/compatibilidade-windows-ui.md`](./setores/03-frontend-ui-design/regras/compatibilidade-windows-ui.md)
-- **Skills (17)**:
+- **Skills (20)**:
   1. [`impeccable`](./setores/03-frontend-ui-design/skills/impeccable/SKILL.md) — `v4.12.0`: tipografia, layouts, modos e 24 comandos (`polish`, `critique`, `audit`, `typeset`, `bolder`, `quieter`).
-  2. [`design-taste-frontend`](./setores/03-frontend-ui-design/skills/design-taste-frontend/SKILL.md) — `tasteskill v2.5.1`: sistema completo com fotos curadas, ícones reais e finish gate (+ módulo `app-screens/`).
-  3. [`frontend-design`](./setores/03-frontend-ui-design/skills/frontend-design/SKILL.md) — Interfaces web autênticas.
-  4. [`gemini-frontend-design`](./setores/03-frontend-ui-design/skills/gemini-frontend-design/SKILL.md) — Design Google Gemini: tipografia estrita de 3 tamanhos e abandono do split 50/50.
-  5. [`antiwebslop`](./setores/03-frontend-ui-design/skills/antiwebslop/SKILL.md) — Padrões anti-slop e lint visual.
-  6. [`ui-component-libraries`](./setores/03-frontend-ui-design/skills/ui-component-libraries/SKILL.md) — As 10 bibliotecas/registries essenciais (shadcn, Coss UI, Kibo UI, Bencho, Radix, Magic UI, Preline, React Bits, Aceternity, Tactile).
-  7. [`pick-ui-library`](./setores/03-frontend-ui-design/skills/pick-ui-library/SKILL.md) — Seleção curada de libs especializadas (drawers Vaul, command, OTP, charts, dnd).
-  8. [`figma-context`](./setores/03-frontend-ui-design/skills/figma-context/SKILL.md) — Servidor MCP `figma` (`GLips/Figma-Context-MCP`) para extrair layout e tokens direto do Figma.
-  9. [`pocket-design`](./setores/03-frontend-ui-design/skills/pocket-design/SKILL.md) — Servidor MCP `pocket-design`: ícones SVG, fontes, shadcn/React Bits, easings e OKLCH.
-  10. [`theme-factory`](./setores/03-frontend-ui-design/skills/theme-factory/SKILL.md) — 10 temas prontos + criação de paletas.
-  11. [`prototype`](./setores/03-frontend-ui-design/skills/prototype/SKILL.md) — Prototipação multi-variante atrás de seletor interativo ao vivo.
-  12. [`learn-taste`](./setores/03-frontend-ui-design/skills/learn-taste/SKILL.md) — Transforma correções visuais da sessão em regras permanentes (`DESIGN.md` / lint).
-  13. [`web-design-guidelines`](./setores/03-frontend-ui-design/skills/web-design-guidelines/SKILL.md) — Diretrizes Web Interface Vercel.
-  14. [`writing-guidelines`](./setores/03-frontend-ui-design/skills/writing-guidelines/SKILL.md) — Microcopy e escrita de UI.
-  15. [`web-artifacts-builder`](./setores/03-frontend-ui-design/skills/web-artifacts-builder/SKILL.md) — Apps React + shadcn/ui multi-tela (via Git Bash + `pnpm`).
-  16. [`canvas-design`](./setores/03-frontend-ui-design/skills/canvas-design/SKILL.md) — Peças visuais estáticas (`.png`/`.pdf`).
-  17. [`algorithmic-art`](./setores/03-frontend-ui-design/skills/algorithmic-art/SKILL.md) — Arte generativa p5.js.
+  2. [`anti-ui-slop`](./setores/03-frontend-ui-design/skills/anti-ui-slop/SKILL.md) — `v1.3.1` (`uizze`): elimina UI genérica com playbooks, contrato de design e finish gate.
+  3. [`thinkui-anti-slop`](./setores/03-frontend-ui-design/skills/thinkui-anti-slop/SKILL.md) — Gate em 6 passos: 4 estados obrigatórios, dados reais e elemento dominante.
+  4. [`thinkui`](./setores/03-frontend-ui-design/skills/thinkui/SKILL.md) — Guia de consulta de referências reais via ThinkUI MCP (`thinkui.xyz/mcp`).
+  5. [`design-taste-frontend`](./setores/03-frontend-ui-design/skills/design-taste-frontend/SKILL.md) — `tasteskill v2.5.1`: sistema completo com fotos curadas, ícones reais e finish gate (+ módulo `app-screens/`).
+  6. [`frontend-design`](./setores/03-frontend-ui-design/skills/frontend-design/SKILL.md) — Interfaces web autênticas.
+  7. [`gemini-frontend-design`](./setores/03-frontend-ui-design/skills/gemini-frontend-design/SKILL.md) — Design Google Gemini: tipografia estrita de 3 tamanhos e abandono do split 50/50.
+  8. [`antiwebslop`](./setores/03-frontend-ui-design/skills/antiwebslop/SKILL.md) — Padrões anti-slop (`repair-not-remove`) e lint visual (`slop-lint.mjs`).
+  9. [`ui-component-libraries`](./setores/03-frontend-ui-design/skills/ui-component-libraries/SKILL.md) — As 10 bibliotecas/registries essenciais (shadcn, Coss UI, Kibo UI, Bencho, Radix, Magic UI, Preline, React Bits, Aceternity, Tactile).
+  10. [`pick-ui-library`](./setores/03-frontend-ui-design/skills/pick-ui-library/SKILL.md) — Seleção curada de libs especializadas (drawers Vaul, command, OTP, charts, dnd).
+  11. [`figma-context`](./setores/03-frontend-ui-design/skills/figma-context/SKILL.md) — Servidor MCP `figma` (`GLips/Figma-Context-MCP`) para extrair layout e tokens direto do Figma.
+  12. [`pocket-design`](./setores/03-frontend-ui-design/skills/pocket-design/SKILL.md) — Servidor MCP `pocket-design`: ícones SVG, fontes, shadcn/React Bits, easings e OKLCH.
+  13. [`theme-factory`](./setores/03-frontend-ui-design/skills/theme-factory/SKILL.md) — 10 temas prontos + criação de paletas.
+  14. [`web-design-guidelines`](./setores/03-frontend-ui-design/skills/web-design-guidelines/SKILL.md) — `v1.1.0` (Vercel): auditoria de acessibilidade e diretrizes Web Interface locais (`references/command.md`).
+  15. [`writing-guidelines`](./setores/03-frontend-ui-design/skills/writing-guidelines/SKILL.md) — Microcopy e escrita de UI.
+  16. [`prototype`](./setores/03-frontend-ui-design/skills/prototype/SKILL.md) — Prototipação multi-variante atrás de seletor interativo ao vivo.
+  17. [`learn-taste`](./setores/03-frontend-ui-design/skills/learn-taste/SKILL.md) — Transforma correções visuais da sessão em regras permanentes (`DESIGN.md` / lint).
+  18. [`web-artifacts-builder`](./setores/03-frontend-ui-design/skills/web-artifacts-builder/SKILL.md) — Apps React + shadcn/ui multi-tela (via Git Bash + `pnpm`).
+  19. [`canvas-design`](./setores/03-frontend-ui-design/skills/canvas-design/SKILL.md) — Peças visuais estáticas (`.png`/`.pdf`).
+  20. [`algorithmic-art`](./setores/03-frontend-ui-design/skills/algorithmic-art/SKILL.md) — Arte generativa p5.js.
 
 ## Setor 04 — Motion, Animações & Acabamento (`setores/04-motion-animacoes-acabamento/`)
 - **Visão Geral**: [`SETOR.md`](./setores/04-motion-animacoes-acabamento/SETOR.md)
